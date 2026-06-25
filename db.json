@@ -1,0 +1,442 @@
+{
+  "villas": [
+    {
+      "id": "villa-1",
+      "title": "Villa Uluwatu Cliffside",
+      "description": "Perched on the dramatic cliffs of Uluwatu, this villa offers unparalleled Indian Ocean views, a 20-meter infinity pool, and dedicated butler service.",
+      "longDescription": "Experience the pinnacle of tropical luxury at Villa Uluwatu Cliffside. Designed by award-winning architects, this property blends contemporary minimalism with traditional Balinese accents. The highlight of the villa is the dramatic cliff-hanging infinity pool that seems to merge directly into the Indian Ocean below. Guests can enjoy private yoga sessions on the outdoor deck, customized culinary experiences prepared by our resident chef, and breathtaking sunsets every evening from the floor-to-ceiling glass lounge.",
+      "price": 1250,
+      "rating": 4.95,
+      "reviewsCount": 48,
+      "location": "Uluwatu, Bali",
+      "images": [
+        "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80"
+      ],
+      "category": "Beachfront",
+      "capacity": 8,
+      "bedrooms": 4,
+      "bathrooms": 5,
+      "amenities": [
+        "Infinity Pool",
+        "Private Chef",
+        "Ocean View",
+        "Spa Room",
+        "Gym",
+        "High-Speed Wi-Fi",
+        "Home Theatre"
+      ],
+      "specifications": {
+        "Property Size": "650 sqm",
+        "Staffing": "24/7 Butler & Private Chef",
+        "Check-In": "14:00",
+        "Check-Out": "11:00",
+        "Distance to Beach": "5 mins walk"
+      },
+      "reviews": [
+        {
+          "id": "rev-1",
+          "name": "Sarah Jenkins",
+          "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80",
+          "rating": 5,
+          "comment": "Absolutely spectacular. The views are even better than the photos. The staff was incredibly attentive, and the chef made the best traditional Indonesian meals we've ever tasted.",
+          "date": "2026-05-15"
+        },
+        {
+          "id": "rev-2",
+          "name": "David Miller",
+          "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80",
+          "rating": 4.9,
+          "comment": "An unforgettable experience. Watching the sunset from the infinity pool is something my family will remember forever. Outstanding service.",
+          "date": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "id": "villa-2",
+      "title": "Amalfi Dream Mansion",
+      "description": "A historic, beautifully restored cliffside estate in Positano, featuring terraced lemon gardens, private sea access, and a heated plunge pool.",
+      "longDescription": "Dating back to the 18th century, Amalfi Dream Mansion is a masterclass in Italian refinement. Located high above Positano, the villa offers 180-degree panoramic views of the Amalfi Coast. Inside, grand high ceilings are adorned with fresco details, complemented by hand-painted ceramic tiles and antique furnishings. Wander down through the private terraced citrus orchards to reach the secluded rocky sun-deck and step straight into the turquoise Mediterranean waters.",
+      "price": 1850,
+      "rating": 4.88,
+      "reviewsCount": 32,
+      "location": "Positano, Italy",
+      "images": [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+      ],
+      "category": "Historic",
+      "capacity": 6,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "amenities": [
+        "Private Sea Access",
+        "Heated Plunge Pool",
+        "Lemon Gardens",
+        "Ocean View",
+        "High-Speed Wi-Fi",
+        "Espresso Bar"
+      ],
+      "specifications": {
+        "Property Size": "480 sqm",
+        "Staffing": "Daily Maid Service & Concierge",
+        "Check-In": "15:00",
+        "Check-Out": "10:00",
+        "Distance to Town": "10 mins walk"
+      },
+      "reviews": [
+        {
+          "id": "rev-3",
+          "name": "Elena Rostova",
+          "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&h=150&q=80",
+          "rating": 5,
+          "comment": "Splendid! The gardens smelled of sweet lemons, and having private sea access was a game-changer. POSITANO is crowded, but this villa is a quiet sanctuary.",
+          "date": "2026-05-20"
+        }
+      ]
+    },
+    {
+      "id": "villa-3",
+      "title": "Santorini Caldera Retreat",
+      "description": "An exquisite whitewashed cave villa in Oia with a private hot tub overlooking the volcano, minimalist cycladic style, and magical sunset views.",
+      "longDescription": "Carved into the volcanic rock face of Oia, Santorini Caldera Retreat combines traditional Cycladic cave design with ultra-modern luxury. The villa's signature features are its curved plaster walls, stone beds, and a subterranean indoor pool that transitions into an outdoor heated jacuzzi. Enjoy uninterrupted views of the Aegean Sea and the world-famous Santorini sunset from your private wrap-around terrace.",
+      "price": 980,
+      "rating": 4.92,
+      "reviewsCount": 54,
+      "location": "Oia, Greece",
+      "images": [
+        "https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1469796466635-455ede028ca8?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80"
+      ],
+      "category": "Beachfront",
+      "capacity": 4,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "amenities": [
+        "Outdoor Jacuzzi",
+        "Indoor Plunge Pool",
+        "Caldera View",
+        "Breakfast Included",
+        "High-Speed Wi-Fi",
+        "Wine Cellar"
+      ],
+      "specifications": {
+        "Property Size": "180 sqm",
+        "Staffing": "Daily Housekeeping & Host",
+        "Check-In": "14:00",
+        "Check-Out": "11:00",
+        "Distance to Oia center": "2 mins walk"
+      },
+      "reviews": [
+        {
+          "id": "rev-4",
+          "name": "Marcus Aurelius",
+          "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&h=150&q=80",
+          "rating": 4.8,
+          "comment": "Perfect location! Watching the sunsets from the hot tub was phenomenal. Very private and clean.",
+          "date": "2026-06-10"
+        }
+      ]
+    },
+    {
+      "id": "villa-4",
+      "title": "Kyoto Zen Temple Lodge",
+      "description": "A luxury modern Ryokan nestled beside a bamboo forest, with private onsen baths, cedar wood construction, and a tranquil rock garden.",
+      "longDescription": "Immerse yourself in Japanese harmony and Zen luxury. The Kyoto Zen Temple Lodge is built entirely from Hinoki cedar wood and features sliding shoji paper screens, tatami mat floors, and state-of-the-art climate and lighting control. Each of the three master suites has its own indoor/outdoor natural hot spring (Onsen) bath. Wake up to the gentle wind rustling the bamboo forest and enjoy a guided morning tea ceremony in our private dry landscape garden.",
+      "price": 1400,
+      "rating": 4.97,
+      "reviewsCount": 29,
+      "location": "Kyoto, Japan",
+      "images": [
+        "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&w=800&q=80"
+      ],
+      "category": "Historic",
+      "capacity": 6,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "amenities": [
+        "Private Onsen",
+        "Zen Rock Garden",
+        "Forest View",
+        "Tea Ceremony Room",
+        "Yukata Robes",
+        "Chef Kaiseki Dinners"
+      ],
+      "specifications": {
+        "Property Size": "350 sqm",
+        "Staffing": "Ryokan Host & Master Tea Chef",
+        "Check-In": "15:00",
+        "Check-Out": "11:00",
+        "Bamboo Forest Distance": "Adjacent"
+      },
+      "reviews": []
+    },
+    {
+      "id": "villa-5",
+      "title": "Aspen Timber peaks Chalet",
+      "description": "A magnificent ski-in/ski-out timber chalet in Colorado, featuring stone fireplaces, a spa room, hot tub, and panoramic mountain view.",
+      "longDescription": "The ultimate winter escape. Located on the ski runs of Aspen Mountain, this grand log chalet features vaulted ceilings, massive hand-carved cedar beams, and floor-to-ceiling stone fireplaces. After a day on the slopes, relax in the private spa room, take a steam shower, or soak in the outdoor hot tub under the stars. In the evening, the grand dining table sits 12, warmed by the roaring log fire.",
+      "price": 1650,
+      "rating": 4.91,
+      "reviewsCount": 42,
+      "location": "Aspen, USA",
+      "images": [
+        "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80"
+      ],
+      "category": "Mountain",
+      "capacity": 10,
+      "bedrooms": 5,
+      "bathrooms": 5.5,
+      "amenities": [
+        "Ski-in/Ski-out",
+        "Outdoor Hot Tub",
+        "Grand Fireplace",
+        "Home Spa & Sauna",
+        "Billiards Table",
+        "Heated Ski Boots Rack"
+      ],
+      "specifications": {
+        "Property Size": "720 sqm",
+        "Staffing": "Ski Concierge & Housekeeper",
+        "Check-In": "16:00",
+        "Check-Out": "10:00",
+        "Lifts Distance": "0 meters"
+      },
+      "reviews": [
+        {
+          "id": "rev-5",
+          "name": "John Doe",
+          "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&h=150&q=80",
+          "rating": 5,
+          "comment": "Unbelievable location. You literally snap your skis on at the front door. The house is gorgeous, cozy, and huge.",
+          "date": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "villa-6",
+      "title": "Maldives Overwater Sanctuary",
+      "description": "An ultra-luxury overwater bungalow with private slide into the lagoon, glass floor viewing portals, and a retractable roof for stargazing.",
+      "longDescription": "Suspended over the crystal-clear turquoise waters of the Baa Atoll, this overwater bungalow is the epitome of Maldivian paradise. The master bedroom features a retractable roof, allowing you to sleep under the starlit sky at the touch of a button. Slide down the private water slide directly from your top deck into the warm lagoon, or view marine life through the glass floor viewing panels inside the living room.",
+      "price": 2200,
+      "rating": 4.99,
+      "reviewsCount": 61,
+      "location": "Baa Atoll, Maldives",
+      "images": [
+        "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=800&q=80"
+      ],
+      "category": "Beachfront",
+      "capacity": 4,
+      "bedrooms": 2,
+      "bathrooms": 3,
+      "amenities": [
+        "Lagoon Water Slide",
+        "Retractable Bed Roof",
+        "Glass Floor Panels",
+        "Private Infinity Pool",
+        "All-Inclusive Dining",
+        "Private Yacht Rental Option"
+      ],
+      "specifications": {
+        "Property Size": "410 sqm",
+        "Staffing": "Dedicated Island Butler",
+        "Check-In": "14:00",
+        "Check-Out": "12:00",
+        "Reef Distance": "10 meters"
+      },
+      "reviews": [
+        {
+          "id": "rev-6",
+          "name": "Sophia Martinez",
+          "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&h=150&q=80",
+          "rating": 5,
+          "comment": "Pure heaven on earth. Watching sharks swim under the living room glass floor is mindblowing. We will return!",
+          "date": "2026-06-18"
+        }
+      ]
+    },
+    {
+      "id": "villa-7",
+      "title": "Swiss Alps Obsidian Chalet",
+      "description": "An architecturally stunning glass-and-steel chalet in Zermatt, featuring breathtaking views of the Matterhorn and indoor swimming pool.",
+      "longDescription": "A marvel of modern alpine design, this chalet integrates raw stone, steel, and massive glass panels that reflect the snow-capped Matterhorn peak. Situated in a car-free village, the chalet is access-controlled and boasts an 18-meter heated indoor swimming pool, a private massage room, a bespoke cinema, and a floating lounge suspended over the gorge.",
+      "price": 2400,
+      "rating": 4.96,
+      "reviewsCount": 19,
+      "location": "Zermatt, Switzerland",
+      "images": [
+        "https://images.unsplash.com/photo-1502784444187-359ac186c5bb?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1542224566-6e85f2e6772f?auto=format&fit=crop&w=800&q=80"
+      ],
+      "category": "Mountain",
+      "capacity": 8,
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "amenities": [
+        "Indoor Heated Pool",
+        "Matterhorn View",
+        "Private Cinema",
+        "Sauna & Steam Room",
+        "Ski Room",
+        "Wine Tasting Lounge"
+      ],
+      "specifications": {
+        "Property Size": "580 sqm",
+        "Staffing": "Chalet Host, Housekeeper & Chef",
+        "Check-In": "16:00",
+        "Check-Out": "11:00",
+        "Lifts Connection": "Electro-taxi provided"
+      },
+      "reviews": []
+    },
+    {
+      "id": "villa-8",
+      "title": "Ibiza Boho Finca",
+      "description": "A luxurious, bohemian-chic villa in the peaceful hills of San Juan, featuring a saltwater pool, sunset yoga deck, and organic garden.",
+      "longDescription": "Embrace the authentic, peaceful soul of Ibiza. Located in the north of the island, this finca has been redesigned as a luxurious bohemian sanctuary. Combining ancient whitewashed walls with sleek micro-cement finishes and rustic wood accents, the villa is surrounded by olive trees, organic vegetable gardens, and an expansive pool deck. In the morning, join our resident wellness instructor on the hilltop yoga deck.",
+      "price": 850,
+      "rating": 4.85,
+      "reviewsCount": 22,
+      "location": "San Juan, Ibiza",
+      "images": [
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
+      ],
+      "category": "Modern",
+      "capacity": 6,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "amenities": [
+        "Saltwater Pool",
+        "Boho Yoga Deck",
+        "Organic Garden",
+        "Outdoor Dining Area",
+        "High-Speed Wi-Fi",
+        "Hi-Fi Sound System"
+      ],
+      "specifications": {
+        "Property Size": "310 sqm",
+        "Staffing": "Daily Maid & Estate Manager",
+        "Check-In": "15:00",
+        "Check-Out": "10:00",
+        "Distance to Beach": "10 mins drive"
+      },
+      "reviews": [
+        {
+          "id": "rev-7",
+          "name": "Lucas Weber",
+          "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=150&h=150&q=80",
+          "rating": 4.8,
+          "comment": "A wonderful, peaceful place. Perfect for families who want to escape the party side of Ibiza and relax in nature.",
+          "date": "2026-06-05"
+        }
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "book-1",
+      "userId": "user-1",
+      "userName": "Alex Guest",
+      "villaId": "villa-1",
+      "villaTitle": "Villa Uluwatu Cliffside",
+      "checkIn": "2026-07-10",
+      "checkOut": "2026-07-15",
+      "guests": 4,
+      "totalPrice": 6250,
+      "status": "Confirmed",
+      "createdAt": "2026-06-20"
+    },
+    {
+      "id": "book-2",
+      "userId": "user-1",
+      "userName": "Alex Guest",
+      "villaId": "villa-3",
+      "villaTitle": "Santorini Caldera Retreat",
+      "checkIn": "2026-08-05",
+      "checkOut": "2026-08-10",
+      "guests": 2,
+      "totalPrice": 4900,
+      "status": "Pending",
+      "createdAt": "2026-06-24"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-1",
+      "email": "user@luxeretreats.com",
+      "name": "Alex Guest",
+      "role": "User",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&h=150&q=80",
+      "preferences": {
+        "categories": [
+          "Beachfront"
+        ],
+        "maxBudget": 1500,
+        "favoriteVillas": [
+          "villa-1",
+          "villa-3"
+        ]
+      }
+    },
+    {
+      "id": "user-2",
+      "email": "manager@luxeretreats.com",
+      "name": "Elena Host",
+      "role": "Manager",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&h=150&q=80",
+      "managedVillas": [
+        "villa-1",
+        "villa-2",
+        "villa-8"
+      ]
+    },
+    {
+      "id": "user-3",
+      "email": "admin@luxeretreats.com",
+      "name": "Marcus Admin",
+      "role": "Admin",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=150&h=150&q=80"
+    }
+  ],
+  "blogs": [
+    {
+      "id": "blog-1",
+      "title": "Uncovering the Magic of Positano's Lemon Terraces",
+      "excerpt": "Wander through the fragrant cliffs of Italy's Amalfi Coast and discover why citrus is Positano's sweet soul.",
+      "image": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=800&q=80",
+      "date": "2026-06-12",
+      "author": "Isabella Moretti",
+      "readTime": "5 min read"
+    },
+    {
+      "id": "blog-2",
+      "title": "Zen & Hinoki: The Architecture of Kyoto Ryokans",
+      "excerpt": "An in-depth look at how traditional Japanese design philosophies create deep, structural serenity.",
+      "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80",
+      "date": "2026-05-28",
+      "author": "Kenji Sato",
+      "readTime": "7 min read"
+    },
+    {
+      "id": "blog-3",
+      "title": "Skiing the Peaks of Aspen: A Luxury Winter Guide",
+      "excerpt": "From heated ski boots racks to private home theaters, here is how to enjoy Colorado in style.",
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "date": "2026-02-18",
+      "author": "Christian Vance",
+      "readTime": "6 min read"
+    }
+  ]
+}
